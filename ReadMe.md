@@ -14,7 +14,7 @@
   <img src="https://komarev.com/ghpvc/?username=SwapnilKachare7&label=Profile%20views&color=8B5CF6&style=flat" alt="SwapnilKachare7" />
 </p>
 
-- 🌱 I’m currently learning **DSA & problem Solving,GenAI and LLMs.**
+- 🌱 I’m currently learning **DSA & AI/ML**
 
 - 💬 Ask me about **Java, Python, Machine Learning**
 
